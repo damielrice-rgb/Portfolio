@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio 3</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="mediaqueries.css">
+
+</head>
+<body>
+  <nav id="desktop-nav">
+    <div class="logo">Damiel Rice</div>
+    <div>
+      <ul class="nav-links">
+        <Li><a href="#about">About</a></Li>
+        <Li><a href="#experience">Experience</a></Li>
+        <Li><a href="#projects">Projects</a></Li>
+        <Li><a href="#contact">Contact</a></Li>
+      </ul>
+    </div>
+  </nav>
+  <nav id="hamburger-nav">
+    <div class="logo">Damiel Rice</div>
+    <div class="hamburger-menu">
+      <div class="hamburger-icon" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="menu-links">
+         <Li><a href="#about" onclick="toggleMenu()">About</a></Li>
+        <Li><a href="#experience" onclick="toggleMenu()">Experience</a></Li>
+        <Li><a href="#projects" onclick="toggleMenu()">Projects</a></Li>
+        <Li><a href="#contact" onclick="toggleMenu()">Contact</a></Li>
+      </div>
+    </div>
+  </nav>
+  <section id="profile">
+    <div class="section__pic-container">
+      <img src="assets/IMG_0612.JPG">
+    </div>
+    <div class="section__text">
+      <p class="section__text__p1">Hello, I'm</p>
+      <h1 class="title">Damiel Rice</h1>
+      <p class="section__text__p2">Frontend Developer</p>
+      <div class="btn-container">
+
+        <button class="btn btn-color-2" onclick="window.open('./assets/resume-eample')">
+          Download CV
+        </button>
+
+        <button class="btn btn-color-1" onclick="location.href='./#contact'">
+          Contact Info
+        </button>
+
+      </div>
+      <div id="socials-container">
+        <img src="assets/linkedin.webp" alt="my linkedin profile" class="icon" onclick="location.href='https://linkedin.com/in/damiel-rice-a28309b1/'">
+
+        <img src="assets/githubicon.png" alt="my github profile" class="icon" onclick="location.href='https://github.com/damielrice-rgb'">
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <p class="section__p1">Get to know more</p>
+    <h1 class="title">About Me</h1>
+    <div class="section-container">
+      <div class="section__pic-container">
+        <img
+        src="assets/IMG_7471.JPG"
+        alt="Profiile picture"
+        class="about-pic">
+      </div>
+
+      <div class="about-details-container">
+        <div class="about-containers">
+          <div class="details-container">
+            <i class="fa-solid fa-briefcase"></i>
+            
+
+          <h3>Experience</h3>
+          <p>2+ years <br >Frontend Development</p>
+          </div>
+
+          <div class="details-container">
+            <i class="fa-solid fa-graduation-cap"></i>
+
+            <h3>Education</h3>
+            <p>Actively pursuing bachelor <br >FreeCode Camp</p>
+          </div>
+        </div>
+        <div class="text-container">
+          <p>I’m a self-driven front-end developer with two years of coding experience, specializing in HTML, CSS, and JavaScript. I enjoy building practical projects that strengthen my understanding of how the web works—from layout and styling to interactivity and state management. I’m always learning, refining my skills, and pushing myself to write better code.
+          </p>
+        </div>
+      </div>
+    </div>
+    <img src="assets/down arrow.png" alt="arrow-icon" class="icon arrow" onclick="location.href='./#experience'">
+    </section>
+  <section id="experience">
+    <p class="section__text__p1">Explore My</p>
+    <h1 class="title">Experience</h1>
+    <div class="experience-details-container">
+      <div class="about-containers">
+        <div class="details-container">
+          <h2 class="experience-sub-title">Frontend Development</h2>
+          <div class="article-container">
+            <article>
+              <i class="fa-solid fa-square-check icon "></i>
+              <h3>HTML</h3>
+              <p>Experienced</p>
+            </article>
+           
+            <article>
+              <i class="fa-solid fa-square-check icon"></i>
+              <h3>CSS</h3>
+              <p>Experienced</p>
+            </article>
+
+            <article>
+              <i class="fa-solid fa-square-check icon"></i>
+              <h3>JavaScript</h3>
+              <p>Intermediate</p>
+            </article>
+
+            <article>
+              <i class="fa-solid fa-square-check icon"></i>
+              <h3>React</h3>
+              <p>Intermediate</p>
+            </article>
+
+            <article>
+              <i class="fa-solid fa-square-check icon"></i>
+              <h3>Tailwind CSS</h3>
+              <p>Intermediate</p>
+            </article>
+
+            <article>
+              <i class="fa-solid fa-square-check icon"></i>
+              <h3>Typescript</h3>
+              <p>Intermediate</p>
+            </article>
+            
+          </div>
+        </div>
+        <div class="details-container">
+          <h2 class="experience-sub-title">Backend Development</h2>
+          <div class="article-container">
+            <article>
+              <i class="fa-solid fa-square-check icon "></i>
+              <h3>Git</h3>
+              <p>Intermediate</p>
+            </article>
+
+            <article>
+              <i class="fa-solid fa-square-check icon "></i>
+              <h3>Github</h3>
+              <p>Intermediate</p>
+            </article>
+
+            <article>
+              <i class="fa-solid fa-square-check icon "></i>
+              <h3>Mongo DB</h3>
+              <p>Intermediate</p>
+            </article>
+
+            <article>
+              <i class="fa-solid fa-square-check icon "></i>
+              <h3>Render</h3>
+              <p>Intermediate</p>
+            </article>
+
+            <article>
+              <i class="fa-solid fa-square-check icon "></i>
+              <h3>Node.js</h3>
+              <p>Intermediate</p>
+            </article>
+
+            <article>
+              <i class="fa-solid fa-square-check icon "></i>
+              <h3>Express.js</h3>
+              <p>Intermediate</p>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </div>
+    <img src="assets/down arrow.png" alt="arrow-icon" class="icon arrow" onclick="location.href='./#projects'">
+  </section>
+
+  <section id="projects">
+    <p class="section__text__p1">Browse My Recent</p>
+  <h1 class="title">Projects</h1>
+  <div class="experience-details-container">
+    
+    <div class="details-container color-container">
+      <div class="article-container">
+        <img src="assets/Construct.png" class="project-img"/>
+        <i class="fa-solid fa-diagram-project project-img"></i>
+      </div>
+      <h2 class="experience-sub-title project-title">Project One</h2>
+      <div class="btn-container">
+        <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/damielrice-rgb/Construction-Website'">Github</button>
+
+        <button class="btn btn-color-2 project-btn" onclick="location.href='https://smithhomerenovations.netlify.app/'">Live Demo</button>
+      </div>
+    </div>
+    
+  
+  <div class="experience-details-container">
+    <div class="details-container color-container">
+      <div class="article-container">
+         <img src="assets/Amazon.png" class="project-img"/>
+        <i class="fa-solid fa-diagram-project project-img"></i>
+      </div>
+      <h2 class="experience-sub-title project-title">Project Two</h2>
+      <div class="btn-container">
+        <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/damielrice-rgb/Amazon-Cart-project'">Github</button>
+
+        <button class="btn btn-color-2 project-btn" onclick="location.href='https://damiel-ecommerce-cart.netlify.app/'">Live Demo</button>
+      </div>
+    </div>
+  </div>
+  <div class="experience-details-container">
+    <div class="details-container color-container">
+      <div class="article-container">
+        <img src="assets/notesapp.png" class="project-img"/>
+        <i class="fa-solid fa-diagram-project project-img"></i>
+      </div>
+      <h2 class="experience-sub-title project-title">Project Three</h2>
+      <div class="btn-container">
+        <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/damielrice-rgb/notes-app-1'">Github</button>
+
+        <button class="btn btn-color-2 project-btn" onclick="location.href='https://notes202.netlify.app'">Live Demo</button>
+      </div>
+    </div>
+    </div>
+  </div>
+  <img src="assets/down arrow.png" alt="arrow-icon" class="icon arrow" onclick="location.href='./#experience'">
+  </section>
+
+  <Section id="contact">
+    <p class="section__text__p1">Get in Touch</p>
+    <h1 class="title">Contact Me</h1>
+    <div class="contact-info-upper-container">
+      <div class="contact-info-container">
+        <i class="fa-solid fa-message icon contact-icon email-icon"></i>
+        <p><a href="mailto:damielrice@gmail.com"></a>Damielrice@gmail.com</p>
+      </div>
+    
+
+     <div class="contact-info-container">
+      <img src="assets/linkedin.webp" alt="linkedin-pic" class="icon contact-icon">
+        <p><a href="https://www.linkedin.com"></a>LinkedIn</p>
+      </div>
+    </div>
+    </div>
+  </Section>
+  <footer>
+    <nav>
+      <div class="nav-links-container">
+        <ul class="nav-links">
+        <Li><a href="#about">About</a></Li>
+        <Li><a href="#experience">Experience</a></Li>
+        <Li><a href="#projects">Projects</a></Li>
+        <Li><a href="#contact">Contact</a></Li>
+      </ul>
+      </div>
+    </nav>
+    <p>Copyright &#169; 2026 Damiel Rice All Rights Reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
